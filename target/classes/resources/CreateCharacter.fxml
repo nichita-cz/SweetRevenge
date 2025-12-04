@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="860" prefWidth="1560" spacing="20" stylesheets="@zStyle.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.CreateCharacterController">
+    <style>
+        -fx-background-color: black;
+    </style>
+
+    <children>
+
+        <Label alignment="CENTER" styleClass="title-label" text="Create Your Character" textAlignment="CENTER">
+         <font>
+            <Font name="Bauhaus 93" size="60.0" />
+         </font>
+         <style>
+            -fx-text-fill: white;
+         </style>
+      </Label>
+
+        <!-- NAME INPUT -->
+        <HBox alignment="CENTER" spacing="10">
+            <Label prefWidth="120" text="Name:" styleClass="form-label">
+               <font>
+                  <Font name="Impact" size="24.0" />
+               </font>
+               <style>
+                  -fx-text-fill: white;
+               </style>
+            </Label>
+            <TextField fx:id="nameField" alignment="CENTER" prefWidth="300" promptText="Enter character name">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+        </HBox>
+
+        <!-- CHARACTER CLASS SELECTION GRID -->
+        <Label text="Choose Your Class:" style="-fx-text-fill: white; -fx-font-size: 28px; -fx-font-family: Impact;" />
+        
+        <GridPane alignment="CENTER" hgap="30" vgap="20">
+            <columnConstraints>
+                <ColumnConstraints />
+                <ColumnConstraints />
+                <ColumnConstraints />
+                <ColumnConstraints />
+                <ColumnConstraints />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints />
+                <RowConstraints />
+            </rowConstraints>
+
+            <!-- BOXER -->
+            <VBox fx:id="boxerCard" alignment="CENTER" spacing="10" onMouseClicked="#selectBoxer" 
+                  style="-fx-background-color: #222; -fx-background-radius: 10; -fx-padding: 15; -fx-cursor: hand;"
+                  GridPane.columnIndex="0">
+                <ImageView fx:id="boxerImage" fitWidth="120" fitHeight="120" preserveRatio="true" />
+                <Label text="Boxer" style="-fx-text-fill: cyan; -fx-font-size: 20px; -fx-font-weight: bold; -fx-font-family: Impact;" />
+                <Label text="HP: 100" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="STR: 15" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="Power: Punch" style="-fx-text-fill: gold; -fx-font-size: 14px;" />
+            </VBox>
+
+            <!-- ASSASSIN -->
+            <VBox fx:id="assassinCard" alignment="CENTER" spacing="10" onMouseClicked="#selectAssassin"
+                  style="-fx-background-color: #222; -fx-background-radius: 10; -fx-padding: 15; -fx-cursor: hand;"
+                  GridPane.columnIndex="1">
+                <ImageView fx:id="assassinImage" fitWidth="120" fitHeight="120" preserveRatio="true" />
+                <Label text="Assassin" style="-fx-text-fill: cyan; -fx-font-size: 20px; -fx-font-weight: bold; -fx-font-family: Impact;" />
+                <Label text="HP: 80" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="STR: 20" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="Power: Stealth" style="-fx-text-fill: gold; -fx-font-size: 14px;" />
+            </VBox>
+
+            <!-- STREET FIGHTER -->
+            <VBox fx:id="streetfighterCard" alignment="CENTER" spacing="10" onMouseClicked="#selectStreetFighter"
+                  style="-fx-background-color: #222; -fx-background-radius: 10; -fx-padding: 15; -fx-cursor: hand;"
+                  GridPane.columnIndex="2">
+                <ImageView fx:id="streetfighterImage" fitWidth="120" fitHeight="120" preserveRatio="true" />
+                <Label text="Street Fighter" style="-fx-text-fill: cyan; -fx-font-size: 20px; -fx-font-weight: bold; -fx-font-family: Impact;" />
+                <Label text="HP: 90" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="STR: 18" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="Power: Combo" style="-fx-text-fill: gold; -fx-font-size: 14px;" />
+            </VBox>
+
+            <!-- WARRIOR -->
+            <VBox fx:id="warriorCard" alignment="CENTER" spacing="10" onMouseClicked="#selectWarrior"
+                  style="-fx-background-color: #222; -fx-background-radius: 10; -fx-padding: 15; -fx-cursor: hand;"
+                  GridPane.columnIndex="3">
+                <ImageView fx:id="warriorImage" fitWidth="120" fitHeight="120" preserveRatio="true" />
+                <Label text="Warrior" style="-fx-text-fill: cyan; -fx-font-size: 20px; -fx-font-weight: bold; -fx-font-family: Impact;" />
+                <Label text="HP: 120" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="STR: 12" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="Power: Shield" style="-fx-text-fill: gold; -fx-font-size: 14px;" />
+            </VBox>
+
+            <!-- BRAWLER -->
+            <VBox fx:id="brawlerCard" alignment="CENTER" spacing="10" onMouseClicked="#selectBrawler"
+                  style="-fx-background-color: #222; -fx-background-radius: 10; -fx-padding: 15; -fx-cursor: hand;"
+                  GridPane.columnIndex="4">
+                <ImageView fx:id="brawlerImage" fitWidth="120" fitHeight="120" preserveRatio="true" />
+                <Label text="Brawler" style="-fx-text-fill: cyan; -fx-font-size: 20px; -fx-font-weight: bold; -fx-font-family: Impact;" />
+                <Label text="HP: 110" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="STR: 16" style="-fx-text-fill: white; -fx-font-size: 14px;" />
+                <Label text="Power: Rage" style="-fx-text-fill: gold; -fx-font-size: 14px;" />
+            </VBox>
+        </GridPane>
+
+        <!-- SELECTED CHARACTER PREVIEW -->
+        <HBox alignment="CENTER" spacing="30" style="-fx-background-color: #111; -fx-background-radius: 15; -fx-padding: 20;">
+            <VBox alignment="CENTER" spacing="10">
+                <Label text="Selected Character:" style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-family: Impact;" />
+                <ImageView fx:id="selectedCharacterImage" fitWidth="150" fitHeight="150" preserveRatio="true" />
+            </VBox>
+            <VBox alignment="CENTER_LEFT" spacing="8">
+                <Label fx:id="selectedClassName" text="Class: None" style="-fx-text-fill: cyan; -fx-font-size: 24px; -fx-font-weight: bold; -fx-font-family: Impact;" />
+                <Label fx:id="selectedClassHP" text="Health: --" style="-fx-text-fill: white; -fx-font-size: 18px;" />
+                <Label fx:id="selectedClassSTR" text="Strength: --" style="-fx-text-fill: white; -fx-font-size: 18px;" />
+                <Label fx:id="selectedClassPower" text="Power: --" style="-fx-text-fill: gold; -fx-font-size: 18px;" />
+            </VBox>
+        </HBox>
+
+        <!-- Buttons -->
+        <HBox alignment="CENTER" spacing="20">
+            <Button fx:id="createBtn" alignment="CENTER" onAction="#handleCreate" styleClass="text-button" text="Create" />
+            <Button fx:id="backBtn" alignment="CENTER" onAction="#handleBack" styleClass="text-button" text="Back" />
+        </HBox>
+
+    </children>
+
+    <padding>
+        <Insets bottom="20" left="20" right="20" top="20" />
+    </padding>
+
+</VBox>

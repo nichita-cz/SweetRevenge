@@ -1,0 +1,6 @@
+{
+    "java.project.sourcePaths": ["src/game"],
+    "java.project.outputPath": "target/classes",
+    "java.project.resourceFilters": ["src/resources"],
+    "java.configuration.updateBuildConfiguration": "automatic"
+}

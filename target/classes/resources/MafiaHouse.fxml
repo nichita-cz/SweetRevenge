@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Ellipse?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.MafiaHouseController">
+   <children>
+      <fx:include source="HUD.fxml" AnchorPane.topAnchor="10.0" AnchorPane.leftAnchor="10.0" />
+      <ImageView fitHeight="860.0" fitWidth="1560.0" pickOnBounds="true" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@MafiaBossHouse.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="openMap" layoutX="20.0" layoutY="200.0" text="Open Map" onAction="#openMap" />
+      
+      <!-- Fight Trigger Ellipse (Boss) -->
+      <Ellipse fx:id="fightEllipse" fill="transparent" layoutX="780.0" layoutY="430.0" 
+               onMouseClicked="#startFight" 
+               onMouseEntered="#handleFightHover" 
+               onMouseExited="#handleFightExit" 
+               radiusX="150.0" radiusY="200.0" 
+               stroke="transparent" strokeType="INSIDE" />
+   </children>
+</AnchorPane>

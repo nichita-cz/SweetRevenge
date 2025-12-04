@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="600.0" style="-fx-background-color: #2b2b2b; -fx-border-color: #ffa500; -fx-border-width: 3;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.InventoryController">
+   <children>
+      <VBox alignment="TOP_CENTER" prefHeight="500.0" prefWidth="600.0" spacing="15.0">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <!-- Title -->
+            <Label text="INVENTORY" textFill="#ffa500">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Label>
+            
+            <!-- Equipped Weapon Display -->
+            <HBox alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: #1a1a1a; -fx-padding: 10;">
+               <children>
+                  <Label text="Equipped Weapon:" textFill="white">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="equippedWeaponLabel" text="None" textFill="#ffa500">
+                     <font>
+                        <Font name="System Bold" size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            
+            <!-- Inventory Grid -->
+            <ScrollPane fitToWidth="true" prefHeight="300.0" style="-fx-background: #1a1a1a; -fx-border-color: #ffa500;" VBox.vgrow="ALWAYS">
+               <content>
+                  <GridPane fx:id="inventoryGrid" hgap="10.0" vgap="10.0" style="-fx-background-color: #1a1a1a; -fx-padding: 10;">
+                  </GridPane>
+               </content>
+            </ScrollPane>
+            
+            <!-- Action Buttons -->
+            <HBox alignment="CENTER" spacing="15.0">
+               <children>
+                  <Button fx:id="useButton" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;" text="Use/Equip">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="dropButton" style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold;" text="Drop">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="closeButton" style="-fx-background-color: #ffa500; -fx-text-fill: white; -fx-font-weight: bold;" text="Close (I)">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

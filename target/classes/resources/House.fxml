@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Ellipse?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25" stylesheets="@zStyle.css" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.HouseController">
+   <children>
+      <fx:include source="HUD.fxml" AnchorPane.topAnchor="10.0" AnchorPane.leftAnchor="10.0" />
+      <ImageView fitHeight="860.0" fitWidth="1560.0" pickOnBounds="true" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@PlayerHouse.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="openMap" layoutX="20.0" layoutY="200.0" text="Open Map" styleClass="text-button" onAction="#openMap" />
+      
+      <!-- Mom NPC Ellipse -->
+      <Ellipse fx:id="momEllipse" fill="transparent" layoutX="800.0" layoutY="450.0" 
+               onMouseClicked="#handleMomClicked" 
+               onMouseEntered="#handleMomHover" 
+               onMouseExited="#handleMomExit" 
+               radiusX="60.0" radiusY="100.0" 
+               stroke="transparent" strokeType="INSIDE" />
+   </children>
+</AnchorPane>

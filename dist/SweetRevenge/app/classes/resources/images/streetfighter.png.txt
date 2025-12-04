@@ -1,0 +1,4 @@
+# Placeholder for street fighter character image
+# Please replace this with an actual PNG image (150x150 or 200x200 pixels)
+# Recommended: A portrait showing a street fighter in combat stance
+# Stats: HP: 90, STR: 18, Power: Combo

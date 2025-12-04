@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Ellipse?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.MapController">
+   <children>
+      <Group viewOrder="1.0">
+         <children>
+            <ImageView fitHeight="860.0" fitWidth="1560.0" pickOnBounds="true">
+               <image>
+                  <Image url="@MapImage.png" />
+               </image>
+            </ImageView>
+            <Ellipse fx:id="homeMarker" fill="transparent" layoutX="150.0" layoutY="474.0" onMouseClicked="#handleMarkerClicked" onMouseEntered="#handleMarkerHover" onMouseExited="#handleMarkerExit" radiusX="150.0" radiusY="90.0" stroke="transparent" strokeType="INSIDE" />
+            <Ellipse fx:id="gymMarker" fill="transparent" layoutX="280.0" layoutY="240.0" onMouseClicked="#handleMarkerClicked" onMouseEntered="#handleMarkerHover" onMouseExited="#handleMarkerExit" radiusX="160.0" radiusY="95.0" stroke="transparent" strokeType="INSIDE" />
+            <Ellipse fx:id="downtownMarker" fill="transparent" layoutX="788.0" layoutY="542.0" onMouseClicked="#handleMarkerClicked" onMouseEntered="#handleMarkerHover" onMouseExited="#handleMarkerExit" radiusX="170.0" radiusY="100.0" stroke="transparent" strokeType="INSIDE" />
+            <Ellipse fx:id="mafiaHouseMarker" fill="transparent" layoutX="1270.0" layoutY="285.0" onMouseClicked="#handleMarkerClicked" onMouseEntered="#handleMarkerHover" onMouseExited="#handleMarkerExit" radiusX="180.0" radiusY="140.0" stroke="transparent" strokeType="INSIDE" />
+            <Ellipse fx:id="bossHouseMarker" fill="transparent" layoutX="1345.0" layoutY="620.0" onMouseClicked="#handleMarkerClicked" onMouseEntered="#handleMarkerHover" onMouseExited="#handleMarkerExit" radiusX="180.0" radiusY="120.0" stroke="transparent" strokeType="INSIDE" />
+         </children>
+      </Group>
+      <fx:include source="HUD.fxml" viewOrder="0.0" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="10.0" />
+   </children>
+</AnchorPane>

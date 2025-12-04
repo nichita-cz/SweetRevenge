@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="game.controllers.HUDController"
+      spacing="15"
+      style="-fx-background-color: rgba(0,0,0,0.7); -fx-padding: 10px; -fx-background-radius: 10;"
+      viewOrder="-1.0"
+      >
+    
+    <!-- Player Avatar -->
+    <ImageView fx:id="avatarImage"
+               fitWidth="60"
+               fitHeight="60"
+               style="-fx-background-radius: 10;"
+               />
+
+    <VBox spacing="5">
+        <Label fx:id="healthLabel"   text="HP: 100"  style="-fx-text-fill: white; -fx-font-size: 16px;"/>
+        <Label fx:id="strengthLabel" text="STR: 20"  style="-fx-text-fill: white; -fx-font-size: 16px;"/>
+        <Label fx:id="moneyLabel"    text="Money: 0"      style="-fx-text-fill: gold;  -fx-font-size: 16px;"/>
+        <Label fx:id="locationLabel" text="Location: Map" style="-fx-text-fill: lightblue; -fx-font-size: 16px;"/>
+    </VBox>
+
+</HBox>

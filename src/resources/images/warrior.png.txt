@@ -1,0 +1,4 @@
+# Placeholder for warrior character image
+# Please replace this with an actual PNG image (150x150 or 200x200 pixels)
+# Recommended: A portrait showing a warrior with armor/shield
+# Stats: HP: 120, STR: 12, Power: Shield

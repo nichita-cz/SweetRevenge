@@ -1,0 +1,4 @@
+# Placeholder for boxer character image
+# Please replace this with an actual PNG image (150x150 or 200x200 pixels)
+# Recommended: A portrait showing a boxer with boxing gloves
+# Stats: HP: 100, STR: 15, Power: Punch

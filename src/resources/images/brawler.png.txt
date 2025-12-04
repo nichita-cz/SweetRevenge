@@ -1,0 +1,4 @@
+# Placeholder for brawler character image
+# Please replace this with an actual PNG image (150x150 or 200x200 pixels)
+# Recommended: A portrait showing a brawler with tough/aggressive look
+# Stats: HP: 110, STR: 16, Power: Rage

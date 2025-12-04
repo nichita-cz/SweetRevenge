@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.shape.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="game.controllers.FightController"
+            prefHeight="1080.0" prefWidth="1920.0"
+            style="-fx-background-color: linear-gradient(to bottom, #0a1929 0%, #061220 50%, #020814 100%);">
+
+    <!-- Top Health Bar Section -->
+    <HBox layoutX="0.0" layoutY="0.0" prefWidth="1920.0" prefHeight="120.0" 
+          style="-fx-background-color: #ffdd00; -fx-alignment: center;" spacing="0">
+        
+        <!-- Player Health Circle (Left) -->
+        <StackPane prefWidth="200" prefHeight="120" alignment="CENTER">
+            <Circle radius="50" fill="transparent" stroke="#000000" strokeWidth="5"/>
+            <VBox alignment="CENTER" spacing="5">
+                <Label fx:id="playerHealthLabel" text="100" 
+                       style="-fx-text-fill: #000000; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+        
+        <!-- Health Bar Connection Line -->
+        <StackPane HBox.hgrow="ALWAYS" alignment="CENTER">
+            <Rectangle fx:id="playerHealthBarRect" height="30" fill="#ff0000"
+                       style="-fx-arc-width: 10; -fx-arc-height: 10;"/>
+            <Rectangle height="30" fill="transparent" stroke="#000000" strokeWidth="3"
+                       style="-fx-arc-width: 10; -fx-arc-height: 10;" 
+                       width="1520"/>
+        </StackPane>
+        
+        <!-- Enemy Health Circle (Right) -->
+        <StackPane prefWidth="200" prefHeight="120" alignment="CENTER">
+            <Circle radius="50" fill="transparent" stroke="#000000" strokeWidth="5"/>
+            <VBox alignment="CENTER" spacing="5">
+                <Label fx:id="enemyHealthLabel" text="59" 
+                       style="-fx-text-fill: #000000; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+        
+    </HBox>
+
+    <!-- FIGHT! Label -->
+    <Label text="FIGHT!" layoutX="810.0" layoutY="150.0"
+           style="-fx-text-fill: white; -fx-font-size: 96px; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 20, 0.5, 0, 0);"/>
+
+    <!-- Player Section (Left) -->
+    <VBox layoutX="100.0" layoutY="300.0" spacing="20" alignment="CENTER">
+        
+        <!-- Player Image/Avatar -->
+        <StackPane>
+            <Rectangle width="200" height="200" fill="#2a2a3e" arcWidth="20" arcHeight="20" stroke="#ff6600" strokeWidth="3"/>
+            <Label text="PLAYER" style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+        </StackPane>
+        
+        <!-- Player Name -->
+        <Label fx:id="playerNameLabel" text="Fighter Name" 
+               style="-fx-text-fill: #ff6600; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+        
+        <!-- Player Stats -->
+        <VBox spacing="10" style="-fx-padding: 20; -fx-background-color: rgba(42, 42, 62, 0.8); -fx-background-radius: 10;">
+            
+            <!-- Health Bar -->
+            <VBox spacing="5">
+                <Label text="Health" style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <ProgressBar fx:id="playerHealthBar" prefWidth="250" prefHeight="30" 
+                                 style="-fx-accent: #4CAF50;"/>
+                    <Label fx:id="playerHealthLabel" text="100/100" 
+                           style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                </HBox>
+            </VBox>
+            
+            <!-- Power/Damage -->
+            <HBox spacing="10">
+                <Label text="Power:" style="-fx-text-fill: #ffcc00; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <Label fx:id="playerPowerLabel" text="50" 
+                       style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </HBox>
+            
+            <!-- Equipped Weapon -->
+            <HBox spacing="10">
+                <Label text="Weapon:" style="-fx-text-fill: #00bcd4; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <Label fx:id="playerWeaponLabel" text="Bare Fists" 
+                       style="-fx-text-fill: white; -fx-font-size: 16px;"/>
+            </HBox>
+            
+        </VBox>
+        
+    </VBox>
+
+    <!-- Enemy Section (Right) -->
+    <VBox layoutX="1520.0" layoutY="300.0" spacing="20" alignment="CENTER">
+        
+        <!-- Enemy Image/Avatar -->
+        <StackPane>
+            <Rectangle width="200" height="200" fill="#3e2a2a" arcWidth="20" arcHeight="20" stroke="#f44336" strokeWidth="3"/>
+            <Label text="ENEMY" style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+        </StackPane>
+        
+        <!-- Enemy Name -->
+        <Label fx:id="enemyNameLabel" text="Street Thug" 
+               style="-fx-text-fill: #f44336; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+        
+        <!-- Enemy Stats -->
+        <VBox spacing="10" style="-fx-padding: 20; -fx-background-color: rgba(62, 42, 42, 0.8); -fx-background-radius: 10;">
+            
+            <!-- Health Bar -->
+            <VBox spacing="5">
+                <Label text="Health" style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <ProgressBar fx:id="enemyHealthBar" prefWidth="250" prefHeight="30" 
+                                 style="-fx-accent: #f44336;"/>
+                    <Label fx:id="enemyHealthLabel" text="80/80" 
+                           style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                </HBox>
+            </VBox>
+            
+            <!-- Power/Damage -->
+            <HBox spacing="10">
+                <Label text="Power:" style="-fx-text-fill: #ffcc00; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <Label fx:id="enemyPowerLabel" text="30" 
+                       style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </HBox>
+            
+        </VBox>
+        
+    </VBox>
+
+    <!-- Battle Log (Center) -->
+    <VBox layoutX="660.0" layoutY="450.0" spacing="10" prefWidth="600" prefHeight="250"
+          style="-fx-background-color: rgba(0, 0, 0, 0.7); -fx-background-radius: 10; -fx-padding: 15;">
+        
+        <Label text="Battle Log" style="-fx-text-fill: #ff6600; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+        
+        <ScrollPane fx:id="battleLogScrollPane" fitToWidth="true" prefHeight="200"
+                    style="-fx-background: transparent; -fx-background-color: transparent;">
+            <VBox fx:id="battleLogBox" spacing="5" style="-fx-padding: 5;"/>
+        </ScrollPane>
+        
+    </VBox>
+
+    <!-- Action Buttons (Bottom) -->
+    <HBox layoutX="660.0" layoutY="750.0" spacing="20" alignment="CENTER">
+        
+        <Button fx:id="attackButton" text="ATTACK" onAction="#handleAttack"
+                prefWidth="200" prefHeight="60"
+                style="-fx-background-color: #ff6600; -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; -fx-background-radius: 10;">
+        </Button>
+        
+        <Button fx:id="defendButton" text="DEFEND" onAction="#handleDefend"
+                prefWidth="200" prefHeight="60"
+                style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; -fx-background-radius: 10;">
+        </Button>
+        
+        <Button fx:id="useItemButton" text="USE ITEM" onAction="#handleUseItem"
+                prefWidth="200" prefHeight="60"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; -fx-background-radius: 10;">
+        </Button>
+        
+    </HBox>
+
+    <!-- Flee Button -->
+    <Button fx:id="fleeButton" text="FLEE" onAction="#handleFlee"
+            layoutX="860.0" layoutY="850.0"
+            prefWidth="200" prefHeight="50"
+            style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; -fx-background-radius: 10;">
+    </Button>
+
+    <!-- Round Counter -->
+    <Label fx:id="roundLabel" text="Round 1" 
+           layoutX="50.0" layoutY="50.0"
+           style="-fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+</AnchorPane>

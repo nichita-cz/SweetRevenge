@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Ellipse?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.BossHouseController">
+   <children>
+      <fx:include source="HUD.fxml" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="10.0" />
+      <ImageView fitHeight="860.0" fitWidth="1560.0" pickOnBounds="true" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@BossHouse.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="openMap" layoutX="20.0" layoutY="200.0" onAction="#openMap" text="Open Map" />
+      
+      <!-- Guard Fight Ellipse -->
+      <Ellipse fx:id="guardFightEllipse" fill="#ff000033" layoutX="1023.0" layoutY="389.0" onMouseClicked="#startGuardFight" onMouseEntered="#handleGuardFightHover" onMouseExited="#handleGuardFightExit" radiusX="100.0" radiusY="138.0" stroke="#ff0000" strokeType="INSIDE" strokeWidth="2.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,4 @@
+# Placeholder for assassin character image
+# Please replace this with an actual PNG image (150x150 or 200x200 pixels)
+# Recommended: A portrait showing an assassin with stealth/ninja aesthetic
+# Stats: HP: 80, STR: 20, Power: Stealth

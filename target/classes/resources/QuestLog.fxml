@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="game.controllers.QuestLogController"
+      style="-fx-background-color: #2a2a2a;" spacing="10" alignment="TOP_CENTER" prefWidth="800" prefHeight="600">
+    
+    <!-- Title -->
+    <HBox alignment="CENTER" style="-fx-padding: 20;">
+        <Label text="QUEST LOG" style="-fx-text-fill: #ffa500; -fx-font-size: 28; -fx-font-weight: bold;"/>
+    </HBox>
+    
+    <Separator style="-fx-background-color: #555;"/>
+    
+    <!-- Tab Pane for different quest categories -->
+    <TabPane fx:id="questTabPane" VBox.vgrow="ALWAYS" style="-fx-background-color: #2a2a2a;">
+        <!-- Active Quests Tab -->
+        <Tab text="Active Quests" closable="false">
+            <ScrollPane fitToWidth="true" style="-fx-background: #2a2a2a;">
+                <VBox fx:id="activeQuestsBox" spacing="10" style="-fx-padding: 20; -fx-background-color: #2a2a2a;"/>
+            </ScrollPane>
+        </Tab>
+        
+        <!-- Available Quests Tab -->
+        <Tab text="Available Quests" closable="false">
+            <ScrollPane fitToWidth="true" style="-fx-background: #2a2a2a;">
+                <VBox fx:id="availableQuestsBox" spacing="10" style="-fx-padding: 20; -fx-background-color: #2a2a2a;"/>
+            </ScrollPane>
+        </Tab>
+        
+        <!-- Completed Quests Tab -->
+        <Tab text="Completed Quests" closable="false">
+            <ScrollPane fitToWidth="true" style="-fx-background: #2a2a2a;">
+                <VBox fx:id="completedQuestsBox" spacing="10" style="-fx-padding: 20; -fx-background-color: #2a2a2a;"/>
+            </ScrollPane>
+        </Tab>
+    </TabPane>
+    
+    <!-- Close Button -->
+    <HBox alignment="CENTER" style="-fx-padding: 20;">
+        <Button fx:id="closeButton" text="Close" 
+                style="-fx-background-color: #8b0000; -fx-text-fill: white; -fx-font-size: 14; -fx-padding: 10 30; -fx-cursor: hand;"/>
+    </HBox>
+    
+</VBox>

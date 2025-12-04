@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Ellipse?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.GymController">
+   <children>
+      <fx:include source="HUD.fxml" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="10.0" />
+      <ImageView fitHeight="860.0" fitWidth="1560.0" pickOnBounds="true" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@GymImage.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="openMap" layoutX="20.0" layoutY="200.0" onAction="#openMap" text="Open Map" />
+      <Ellipse fx:id="coachEllipse" centerX="300.0" centerY="400.0" fill="TRANSPARENT" layoutX="1082.0" layoutY="160.0" onMouseClicked="#handleCoachClicked" onMouseEntered="#handleCoachHover" onMouseExited="#handleCoachExit" radiusX="100.0" radiusY="156.0" stroke="TRANSPARENT" strokeWidth="3.0" />
+      <Ellipse fx:id="trainingEquipmentEllipse" centerX="800.0" centerY="450.0" fill="TRANSPARENT" layoutX="-260.0" layoutY="96.0" onMouseClicked="#handleTrainingClicked" onMouseEntered="#handleTrainingHover" onMouseExited="#handleTrainingExit" radiusX="205.0" radiusY="113.0" stroke="TRANSPARENT" strokeWidth="3.0" />
+   </children>
+</AnchorPane>

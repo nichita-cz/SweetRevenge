@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" prefHeight="600" prefWidth="800" spacing="40" stylesheets="@zStyle.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.controllers.SaveScreenController">
+    <style>
+        -fx-background-color: black;
+    </style>
+
+    <padding>
+        <Insets bottom="40" left="40" right="40" top="40" />
+    </padding>
+
+    <!-- Title -->
+    <Label text="SAVES">
+        <font><Font name="Impact" size="48" /></font>
+        <style>
+            -fx-text-fill: white;
+        </style>
+    </Label>
+
+    <!-- Grid of 6 Save Slots -->
+    <GridPane alignment="CENTER" hgap="30" vgap="30">
+
+        <!-- Row 1 -->
+        <Pane fx:id="slot1" prefHeight="120" prefWidth="180" style="-fx-background-color: #333; -fx-background-radius: 10;">
+            <Label layoutX="60" layoutY="50" text="Save 1" textFill="white" />
+        </Pane>
+
+        <Pane fx:id="slot2" prefHeight="120" prefWidth="180" style="-fx-background-color: #333; -fx-background-radius: 10;" GridPane.columnIndex="1">
+            <Label layoutX="60" layoutY="50" text="Save 2" textFill="white" />
+        </Pane>
+
+        <Pane fx:id="slot3" prefHeight="120" prefWidth="180" style="-fx-background-color: #333; -fx-background-radius: 10;" GridPane.columnIndex="2">
+            <Label layoutX="60" layoutY="50" text="Save 3" textFill="white" />
+        </Pane>
+
+        <!-- Row 2 -->
+        <Pane fx:id="slot4" prefHeight="120" prefWidth="180" style="-fx-background-color: #333; -fx-background-radius: 10;" GridPane.rowIndex="1">
+            <Label layoutX="60" layoutY="50" text="Save 4" textFill="white" />
+        </Pane>
+
+        <Pane fx:id="slot5" prefHeight="120" prefWidth="180" style="-fx-background-color: #333; -fx-background-radius: 10;" GridPane.columnIndex="1" GridPane.rowIndex="1">
+            <Label layoutX="60" layoutY="50" text="Save 5" textFill="white" />
+        </Pane>
+
+        <Pane fx:id="slot6" prefHeight="120" prefWidth="180" style="-fx-background-color: #333; -fx-background-radius: 10;" GridPane.columnIndex="2" GridPane.rowIndex="1">
+            <Label layoutX="60" layoutY="50" text="Save 6" textFill="white" />
+        </Pane>
+      <columnConstraints>
+         <ColumnConstraints />
+         <ColumnConstraints />
+         <ColumnConstraints />
+      </columnConstraints>
+      <rowConstraints>
+         <RowConstraints />
+         <RowConstraints />
+      </rowConstraints>
+
+    </GridPane>
+   <Button fx:id="backToMainMenu" mnemonicParsing="false" onAction="#backToMainMenu" styleClass="text-button" text="Main Menu" />
+
+</VBox>
